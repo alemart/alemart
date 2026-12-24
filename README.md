@@ -4,7 +4,7 @@ I'm a software engineer from Brazil 🇧🇷
 
 📫 Contact me at <alemartf@gmail.com>
 
-While you're here, scan the QR code below with your phone, then scan the picture to play a quick WebAR game 😄
+While you're here, play a quick game made with my AR library! Use your phone to scan the QR code and the image.
 
 <img alt="Basketball game" src="https://github.com/user-attachments/assets/c4f3ccd6-73bb-4d03-8650-6059f7666805" />
 
